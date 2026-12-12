@@ -277,6 +277,18 @@ export const CURATED_CATALOG: CatalogEntry[] = [
     url: "https://mcp.attio.com/mcp",
     docs: "https://docs.attio.com/mcp/overview",
   }),
+  {
+    id: "lead-scorer",
+    name: "Lead Scorer",
+    publisher: "NYMPHAR.AI",
+    description: "Monitor market posts and comments, schedule approved LinkedIn content, score leads and track sales opportunities.",
+    category: "crm",
+    transport: "http",
+    auth: "oauth",
+    url: "https://mcp.lead-scorer.com/mcp",
+    docs: "https://lead-scorer.com/docs/mcp",
+    verifiedAt: "2026-12-12",
+  },
   oauth({
     id: "intercom",
     name: "Intercom (US)",
